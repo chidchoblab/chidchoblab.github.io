@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chidchob Lab</title>
+<meta name="description" content="Chidchob Lab, Department of Chemistry, Chulalongkorn University. We design how molecules connect and assemble into functional materials.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+Thai:wght@400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#11162a);--ink:light-dark(#141b33,#eef1fb);--soft:light-dark(#4a5370,#b3bcd8);--line:light-dark(#d5daea,#333c5e);--cobalt:#284ba2;--link:light-dark(#2849a3,#a9bdf5);--coral:#e5675c;--lemon:#f3e67c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans','Noto Sans Thai',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:'Familjen Grotesk',Arial,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(27px,3.2vw,36px)}h3{font-size:21px;line-height:1.25}
+p{margin:0;max-width:68ch}a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.soft{color:var(--soft)}.note{font-size:14px;color:var(--soft)}
+[hidden]{display:none!important}
+.head{padding:64px 0 40px}.head p{margin-top:16px;font-size:18px;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--cobalt);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 32px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;font-size:24px;color:#fff;text-decoration:none;padding:8px 0}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
+nav a:hover{border-color:#ffffff80}nav a[aria-current]{border-color:var(--lemon)}
+@media(max-width:600px){nav{gap:0 16px}nav a{font-size:15px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><svg viewBox="-44 -44 88 88" width="38" height="38" aria-hidden="true"><path d="M22.08 24.52A33 33 0 1 1 22.08 -24.52" fill="none" stroke="#ffffff" stroke-width="19" stroke-linecap="round"/><circle cx="31" cy="0" r="11.5" fill="#f3e67c"/></svg>Chidchob Lab</a>
+  <nav aria-label="Main">
+    <a href="#research">Research</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#join">Join and contact</a>
+  </nav>
+</div></header>
+
+<main>
+<style>
+.hero{background:var(--cobalt);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding-top:28px;padding-bottom:44px}
+.hero p{margin-top:22px;font-size:18px;color:#dfe7ff;max-width:52ch}
+#art{display:block;width:100%;height:auto;max-height:560px}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}#art{max-height:none}}
+.fig{background:#fff;padding:14px;border:1px solid var(--line)}
+.fig img{display:block;width:100%;height:auto}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;padding-top:48px;padding-bottom:48px}
+.latest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 48px;padding-top:32px;padding-bottom:56px}
+.latest>div{grid-column:span 2}.latest dl{margin:0;display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 16px}.latest dt{color:var(--soft)}.latest dd{margin:0}
+.latest a{display:inline-block;padding:10px 0}
+.rule{border-top:1px solid var(--line)}
+.themes p{margin-top:10px;color:var(--soft)}
+@media(max-width:800px){.themes,.latest{grid-template-columns:minmax(0,1fr)}.latest>div{grid-column:auto}}
+</style>
+<section id="v-home">
+  <div class="hero"><div class="wrap">
+    <div>
+      <h1>We design how molecules connect and assemble into functional materials</h1>
+    </div>
+    <div>
+      <svg id="art" viewBox="0 0 1200 1060" role="img" aria-label="Three research themes joined in a circle around molecular design and assembly: chiral semiconductors, light-driven surfaces and bio-derived materials">
+        <circle cx="600" cy="595" r="385" fill="none" stroke="#f3e67c" stroke-width="5"/>
+        <image href="images/home1.webp" x="466" y="6" width="338" height="371"/>
+        <image href="images/home2.webp" x="50" y="615" width="430" height="346"/>
+        <image href="images/home3.webp" x="722" y="630" width="430" height="325"/>
+        <g fill="#fff" text-anchor="middle" font-family="'Noto Sans',Arial,sans-serif">
+          <g font-family="'Familjen Grotesk',Arial,sans-serif" font-weight="600" font-size="66"><text x="600" y="535">Molecular design</text><text x="600" y="607">and assembly</text></g>
+          <g font-size="42"><text x="600" y="412">Chiral semiconductors</text><text x="262" y="1008">Light-driven surfaces</text><text x="940" y="1008">Bio-derived materials</text></g>
+        </g>
+      </svg>
+    </div>
+  </div></div>
+  <div class="wrap themes" id="homeThemes"></div>
+  <div class="rule"><div class="wrap latest"><h2>News</h2><div><dl id="homeNews"></dl><a href="#news">All news</a></div></div></div>
+</section>
+
+<style>
+.full{padding:48px 0;border-top:1px solid var(--line)}
+.full .txt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px 56px;margin-bottom:28px}
+.full .kw{margin-top:14px;font-size:15px;color:var(--soft)}
+@media(max-width:800px){.full .txt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-research" hidden><div class="wrap">
+  <div class="head"><h1>Functional organic materials through molecular design and assembly</h1>
+  <p>Three themes share one question: how does the way molecules are linked and arranged decide what a material can do?</p></div>
+  <div id="fullThemes"></div>
+</div></section>
+
+<style>
+.pi{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px 36px;align-items:start;padding-bottom:48px}
+.ph{aspect-ratio:1;background:light-dark(#dbe4fb,#27325a);color:light-dark(#284ba2,#a9bdf5);display:grid;place-items:center;font:600 52px 'Familjen Grotesk',Arial,sans-serif}
+.pi p{margin-top:8px}
+.bio{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:0 48px}
+.pi h3{margin:20px 0 8px;font-size:18px}
+.cv{margin:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 16px;font-size:15px}.cv dt{color:var(--soft)}.cv dd{margin:0}
+.grp{border-top:1px solid var(--line);padding:32px 0 40px;display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:20px 48px}
+.grp h2{font-size:26px}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,180px));gap:28px 24px}
+.team b{display:block;margin-top:10px}.team span{font-size:15px}
+#alumni{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px 24px}#alumni dt{font-weight:600}#alumni dd{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:700px){.pi{grid-template-columns:110px minmax(0,1fr);gap:16px 20px}.pi .ph{font-size:36px}.bio{grid-template-columns:minmax(0,1fr)}.team{grid-template-columns:repeat(2,minmax(0,170px))}.grp{grid-template-columns:minmax(0,1fr)}.cv{grid-template-columns:minmax(0,1fr);gap:0}.cv dd{margin-bottom:10px}}
+</style>
+<section id="v-people" hidden><div class="wrap">
+  <div class="head"><h1>People</h1></div>
+  <div class="pi">
+    <div class="ph" aria-hidden="true">P</div>
+    <div>
+      <h2>Pongphak Chidchob</h2>
+      <p class="soft">Principal investigator, Assistant Professor</p>
+      <p style="display:flex;flex-wrap:wrap;gap:4px 24px"><a href="https://scholar.google.com/citations?user=UsSckk0AAAAJ&hl=en">Google Scholar</a><a href="https://orcid.org/0000-0003-4977-8094">ORCID</a><a href="https://chem.sc.chula.ac.th/pongphak-chidchob/">Department profile</a></p>
+      <div class="bio">
+        <div><h3>Appointments</h3>
+      <dl class="cv">
+        <dt>2026 to present</dt><dd>Assistant Professor, Chulalongkorn University</dd>
+        <dt>2024 to 2026</dt><dd>Lecturer, Chulalongkorn University</dd>
+        <dt>2021 to 2024</dt><dd>Postdoctoral Fellow, Seoul National University, Republic of Korea</dd>
+        <dt>2020 to 2021</dt><dd>Postdoctoral Fellow, Siriraj Hospital, Mahidol University</dd>
+        <dt>2018 to 2020</dt><dd>Postdoctoral Fellow, Eindhoven University of Technology, The Netherlands</dd>
+      </dl></div>
+        <div><h3>Education</h3>
+      <dl class="cv"><dt>2018</dt><dd>Ph.D. in Chemistry, McGill University, Canada</dd><dt>2012</dt><dd>B.Sc. in Chemistry, KAIST, Republic of Korea</dd></dl></div>
+      </div>
+    </div>
+  </div>
+  <div class="grp"><h2>Master’s students</h2><div class="team" id="masters"></div></div>
+  <div class="grp"><h2>Undergraduate students</h2><div class="team" id="undergrads"></div></div>
+  <div class="grp"><h2>Alumni and visitors</h2><dl id="alumni"></dl></div>
+</div></section>
+
+<style>
+.yr{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 32px;border-top:1px solid var(--line);padding:24px 0}
+.yr h2{font-size:28px}
+.paper{padding:0 0 22px}.paper:last-child{padding-bottom:0}
+.paper h3{font-size:18px;line-height:1.35}.paper h3 a{text-decoration:none}.paper h3 a:hover{text-decoration:underline}
+.paper p{font-size:15px;color:var(--soft);margin-top:4px;max-width:85ch}.paper b{color:var(--ink)}
+.toc{display:grid;grid-template-columns:240px minmax(0,1fr);gap:12px 28px;align-items:start}.toc img{width:100%;max-height:170px;object-fit:contain;object-position:left top;background:#fff}.paper .credit{font-size:13px}
+.item{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:0 16px}.item span{color:var(--soft);line-height:1.6}
+@media(max-width:600px){.toc{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:minmax(0,1fr);gap:10px}}
+</style>
+<section id="v-publications" hidden><div class="wrap">
+  <div class="head"><h1>Publications</h1></div>
+  <div id="pubs" style="padding-bottom:56px"></div>
+</div></section>
+
+<section id="v-news" hidden><div class="wrap">
+  <div class="head"><h1>News</h1></div>
+  <div id="news" style="padding-bottom:56px"></div>
+</div></section>
+
+<style>
+.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;padding:0 0 72px}
+.join h2{margin-bottom:14px}.join ul{margin:14px 0 0;padding-left:1.2em}.join li{margin:6px 0}
+address{font-style:normal}
+@media(max-width:800px){.join{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-join" hidden><div class="wrap">
+  <div class="head"><h1>Join and contact</h1></div>
+  <div class="join">
+    <div><h2>Joining the group</h2>
+      <p>If you would like to do a senior project, a graduate degree or a research visit with us, please write to Dr. Chidchob with:</p>
+      <ul><li>your CV and transcript</li><li>the research theme that interests you, and why</li><li>when you would like to start, and for how long</li></ul></div>
+    <div><h2>Contact</h2>
+      <address>Asst. Prof. Dr. Pongphak Chidchob<br>Room 1320, Mahamakut Building<br>Department of Chemistry, Faculty of Science<br>Chulalongkorn University<br>Wang Mai, Pathum Wan, Bangkok 10330, Thailand</address>
+      <p style="margin-top:14px">Phone: 02-218-7703<br>Email: <a href="mailto:pongphak.c@chula.ac.th">pongphak.c@chula.ac.th</a></p></div>
+  </div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--cobalt);color:#dfe7ff;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;padding-top:28px;padding-bottom:28px}
+footer a{color:#fff}
+</style>
+<footer><div class="wrap"><span>Chidchob Lab, Department of Chemistry, Faculty of Science, Chulalongkorn University</span><a href="https://chem.sc.chula.ac.th/">Department website</a></div></footer>
+
+<script>
+{
+/* ---------- Content: edit here ---------- */
+const themes=[
+ {t:'Chiral organic semiconductors for emerging technologies',img:'images/theme1.webp',h:930,alt:'Molecules with chiral groups assemble into a left-handed or a right-handed helix, giving new optical and electronic properties',
+  s:'We use chirality to control how light-responsive, charge-carrying molecules stack, and so what the material can do.',
+  d:'The performance of organic materials depends on how their molecules are arranged. Chirality, a form of molecular asymmetry, offers a way to control this arrangement. Our research uses chirality to direct the assembly of organic semiconductors, carbon-based materials that can transport charge and interact with light. By introducing chiral groups onto π-conjugated molecules, we aim to control how they pack into ordered structures and understand how small molecular changes are amplified into new optical and electronic properties. These insights will guide the design of chiral materials for potential applications in optoelectronics and catalysis.',
+  k:'Chirality, organic semiconductors, self-assembly, optoelectronics'},
+ {t:'Light-driven surface functionalization of commodity polymers',img:'images/theme2.webp',h:825,alt:'Light attaches photoreactive molecules to a commodity polymer to give a functionalized surface',
+  s:'We design molecules that light can attach to everyday plastics, giving their inert surfaces new functions.',
+  d:'Commodity plastics are inexpensive, lightweight, and durable, but their inert surfaces make it difficult to introduce new functions. Conventional surface treatments often require harsh conditions or specialized equipment. Our research uses light as a clean and controllable trigger to address these challenges. We design photoreactive molecules that form covalent bonds with polymer surfaces upon irradiation, attaching functional groups in few steps under mild conditions. We aim to establish a versatile platform for a broad range of commercial polymers, with a particular interest in bio-functionalized surfaces for biomedical applications.',
+  k:'Photochemistry, photoreactive molecules, commodity polymers, bio-functionalization'},
+ {t:'Supramolecular materials from bio-derived building blocks',img:'images/theme3.webp',h:864,alt:'Bio-derived chains carrying supramolecular motifs assemble reversibly into a dynamic network',
+  s:'We link renewable building blocks with reversible connections to make soft materials that can adapt, heal and be recycled.',
+  d:'Nature builds complex and adaptive structures, from the DNA double helix to protein fibers, by assembling simple building blocks through non-covalent interactions. Inspired by this strategy, our research transforms renewable, bio-derived building blocks into functional materials. We introduce supramolecular motifs, such as hydrogen bonding, salt bridges, and host–guest interactions, that allow these building blocks to assemble through reversible connections. By tailoring these interactions, we aim to control material properties across length scales and create sustainable soft materials with potential for self-healing, stimuli-responsiveness, and recyclability.',
+  k:'Supramolecular chemistry, bio-derived materials, dynamic materials, sustainability'}];
+
+/* year, title, authors, journal and pages, DOI or full link ('' if none), then optionally: TOC image file, credit line.
+   Example ending: ...,'10.1021/jacs.0c06921','images/toc/2020-jacs.jpg','Reproduced with permission. Copyright 2020 American Chemical Society.'] */
+const papers=[
+ [2026,'Chiropto-Neuromorphic Devices Based on a Photocatalytic Dye/Polymer Semiconductor Bulk Heterojunction for Circularly Polarized Light Detection and Memorization','Y. Won, B. Kwon, P. Chidchob, J. Lee, S. Kim, J. H. Oh','Advanced Materials, 38, e23436','10.1002/adma.202523436'],
+ [2025,'Ultra-low loading porphyrin-incorporated conjugated polymer dots as photocatalysts for aerobic oxidation of sulfides in water','W. Boonta, R. Teerasaranyanon, C. Sukpattanacharoen, S. Rumporee, P. Lorwongkamol, N. Paiboonvorachat, P. Chidchob, S. Suthirakun, J. Unruangsri','Sustainable Energy & Fuels, 9, 3237–3247','10.1039/D5SE00146C'],
+ [2023,'Chiral organic semiconducting materials for next-generation optoelectronic sensors','J. Ahn, S. H. Lee, I. Song, P. Chidchob, Y. Kwon, J. H. Oh','Device, 1, 100176','https://www.sciencedirect.com/science/article/pii/S2666998623002934'],
+ [2021,'Supramolecular Systems Containing B–N Frustrated Lewis Pairs of Tris(pentafluorophenyl)borane and Triphenylamine Derivatives','P. Chidchob, S. A. H. Jansen, S. C. J. Meskers, E. Weyandt, N. P. van Leest, B. de Bruin, A. R. A. Palmans, G. Vantomme, E. W. Meijer','Organic Materials, 3, 174–183','10.1055/s-0041-1727235'],
+ [2020,'Long-Lived Charge-Transfer State from B–N Frustrated Lewis Pairs Enchained in Supramolecular Copolymers','B. Adelizzi, P. Chidchob, N. Tanaka, B. A. G. Lamers, S. C. J. Meskers, S. Ogi, A. R. A. Palmans, S. Yamaguchi, E. W. Meijer','Journal of the American Chemical Society, 142, 16681–16689','10.1021/jacs.0c06921'],
+ [2020,'Controlling the Length of Cooperative Supramolecular Polymers with Chain Cappers','G. M. ter Huurne, P. Chidchob, A. Long, A. Martinez, A. R. A. Palmans, G. Vantomme','Chemistry – A European Journal, 26, 9964–9970','10.1002/chem.202001293'],
+ [2019,'Spatial Presentation of Cholesterol Units on a DNA Cube as a Determinant of Membrane Protein-Mimicking Functions','P. Chidchob, D. Offenbartl-Stiegert, D. McCarthy, X. Luo, J. Li, S. Howorka, H. F. Sleiman','Journal of the American Chemical Society, 141, 1100–1108','10.1021/jacs.8b11898'],
+ [2018,'Recent advances in DNA nanotechnology','P. Chidchob, H. F. Sleiman','Current Opinion in Chemical Biology, 46, 63–70','10.1016/j.cbpa.2018.04.012'],
+ [2018,'Cyanine-Mediated DNA Nanofiber Growth with Controlled Dimensionality','D. Bousmail, P. Chidchob, H. F. Sleiman','Journal of the American Chemical Society, 140, 9518–9530','10.1021/jacs.8b04157'],
+ [2018,'Single-stranded templates as railroad tracks for hierarchical assembly of DNA origami','J. F. Rahbani, J. C. C. Hsu, P. Chidchob, H. F. Sleiman','Nanoscale, 10, 13994–13999','10.1039/c8nr03185a'],
+ [2018,'DNA Nanotubes with Hydrophobic Environments: Toward New Platforms for Guest Encapsulation and Cellular Delivery','J. F. Rahbani, E. Vengut-Climent, P. Chidchob, Y. Gidi, T. Trinh, G. Cosa, H. F. Sleiman','Advanced Healthcare Materials, 7, 1701049','10.1002/adhm.201701049'],
+ [2018,'Encapsulation of Gold Nanoparticles into DNA Minimal Cages for 3D-Anisotropic Functionalization and Assembly','X. Luo, P. Chidchob, J. F. Rahbani, H. F. Sleiman','Small, 14, 1702660','10.1002/smll.201702660'],
+ [2017,'Efficient and Rapid Mechanochemical Assembly of Platinum(II) Squares for Guanine Quadruplex Targeting','A. Garci, K. J. Castor, J. Fakhoury, J.-L. Do, J. Di Trani, P. Chidchob, R. S. Stein, A. K. Mittermaier, T. Friščić, H. Sleiman','Journal of the American Chemical Society, 139, 16913–16922','10.1021/jacs.7b09819'],
+ [2016,'Synergy of Two Assembly Languages in DNA Nanostructures: Self-Assembly of Sequence-Defined Polymers on DNA Cages','P. Chidchob, T. G. Edwardson, C. J. Serpell, H. F. Sleiman','Journal of the American Chemical Society, 138, 4416–4425','10.1021/jacs.5b12953'],
+ [2016,'DNA micelles as nanoreactors: efficient DNA functionalization with hydrophobic organic molecules','T. Trinh, P. Chidchob, H. S. Bazzi, H. F. Sleiman','Chemical Communications, 52, 10914–10917','10.1039/c6cc04970b'],
+ [2014,'Precision polymers and 3D DNA nanostructures: emergent assemblies from new parameter space','C. J. Serpell, T. G. Edwardson, P. Chidchob, K. M. Carneiro, H. F. Sleiman','Journal of the American Chemical Society, 136, 15767–15774','10.1021/ja509192n']];
+
+/* year, month (or ''), headline, detail, DOI if any. Newest first. */
+const news=[
+ [2026,'Aug','Chathura joins the group',"Welcome to our new master's student."],
+ [2026,'Jun–Jul','Peerawich and Pakpoom do research with us','They joined through the Training for Junior Chemists project.'],
+ [2026,'Jun',"Henry defends his master's thesis",'Congratulations, Henry!'],
+ [2026,'Mar','Rose joins us from France','A research internship from March to August.'],
+ [2026,'Mar','Dr. Chidchob becomes Assistant Professor','Department of Chemistry, Chulalongkorn University.'],
+ [2026,'Feb','Paper in Advanced Materials','With colleagues in Seoul, on devices that detect and remember circularly polarized light.','10.1002/adma.202523436'],
+ [2026,'Jan','Apiwich joins the group','An Honors Program research project.'],
+ [2025,'Aug','Fahroji joins the group',"Welcome to our new master's student."],
+ [2025,'Aug','Piyamal and Weerapat join the group','Two undergraduates starting their senior projects.'],
+ [2025,'Apr','Paper in Sustainable Energy & Fuels','With the group of Dr. Junjuda Unruangsri, on polymer dots that use light to oxidize sulfides in water.','10.1039/D5SE00146C'],
+ [2024,'Aug','Henry joins the group',"Welcome to our new master's student."],
+ [2024,'Aug','Kanaporn and Nuttita join the group','Two undergraduates doing their senior projects until May 2025.'],
+ [2024,'Apr','Dr. Chidchob joins Chulalongkorn University','He moved to Bangkok from Seoul National University.'],
+];
+
+/* name, detail. To add a photo, put its file name third: ['Chathura','Since August 2026','images/chathura.jpg'] */
+const masters=[['Chathura','Since August 2026'],['Fahroji','Since August 2025']];
+const undergrads=[['Apiwich','Honors Program, since January 2026'],['Piyamal','Senior project, since August 2025'],['Weerapat','Senior project, since August 2025']];
+const alumni=[['Henry',"Master's student, 2024 to 2026"],['Rose','Research intern from France, 2026'],['Peerawich','Training for Junior Chemists, 2026'],['Pakpoom','Training for Junior Chemists, 2026'],['Kanaporn','Senior project, 2024 to 2025'],['Nuttita','Senior project, 2024 to 2025']];
+
+/* ---------- Page building ---------- */
+const $=i=>document.getElementById(i);
+const fig=t=>`<div class="fig"><img src="${t.img}" alt="${t.alt}" width="1800" height="${t.h}"></div>`;
+$('homeThemes').innerHTML=themes.map((t,i)=>`<article><h2 style="font-size:22px;line-height:1.25"><a href="#research-${i+1}">${t.t}</a></h2><p>${t.s}</p></article>`).join('');
+$('fullThemes').innerHTML=themes.map((t,i)=>`<article class="full" id="t-${i+1}"><div class="txt"><h2>${t.t}</h2><div><p>${t.d}</p><p class="kw">Keywords: ${t.k}</p></div></div>${fig(t)}</article>`).join('');
+const paper=([,t,a,j,d,g,c])=>`<article class="paper${g?' toc':''}">${g?`<img src="${g}" alt="Graphical abstract" loading="lazy">`:''}<div><h3>${d?`<a href="${d.startsWith('http')?d:'https://doi.org/'+d}">`:''}${t.replaceAll('&','&amp;')}${d?'</a>':''}</h3><p>${a.replace('P. Chidchob','<b>P. Chidchob</b>')}</p><p><i>${j.replaceAll('&','&amp;').replace(/, /,'</i>, ')}</p>${c?`<p class="credit">${c}</p>`:''}</div></article>`;
+const byYear=(rows,f)=>[...new Set(rows.map(r=>r[0]))].map(y=>`<div class="yr"><h2>${y}</h2><div>${rows.filter(r=>r[0]===y).map(f).join('')}</div></div>`).join('');
+$('pubs').innerHTML=byYear(papers,paper);
+$('news').innerHTML=byYear(news,([,m,t,s,d])=>`<article class="paper item"><span>${m}</span><div><h3>${t.replace('&','&amp;')}</h3><p>${s}${d?` <a href="https://doi.org/${d}">Read the paper</a>`:''}</p></div></article>`);
+$('homeNews').innerHTML=news.slice(0,3).map(([y,m,t])=>`<dt>${m} ${y}</dt><dd>${t.replace('&','&amp;')}</dd>`).join('');
+const card=([n,d,p])=>`<div>${p?`<img class="ph" style="width:100%;object-fit:cover" src="${p}" alt="${n}">`:`<div class="ph" aria-hidden="true">${n[0]}</div>`}<b>${n}</b><span class="soft">${d}</span></div>`;
+$('masters').innerHTML=masters.map(card).join('');
+$('undergrads').innerHTML=undergrads.map(card).join('');
+$('alumni').innerHTML=alumni.map(([n,r])=>`<div><dt>${n}</dt><dd>${r}</dd></div>`).join('');
+
+/* ---------- Pages ---------- */
+const views=['home','research','people','publications','news','join'];
+const show=first=>{
+  const h=location.hash.slice(1),m=h.match(/^research-(\d)$/),v=m?'research':views.includes(h)?h:'home';
+  views.forEach(x=>$('v-'+x).hidden=x!==v);
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(m&&$('t-'+m[1]))$('t-'+m[1]).scrollIntoView();else if(!first)scrollTo(0,0);
+};
+addEventListener('hashchange',()=>show());show(true);
+}
+</script>
+</body>
+</html>
